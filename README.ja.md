@@ -168,6 +168,7 @@
 - [PrintNode](https://www.printnode.com/en) — クラウド API → ローカルクライアント → プリンター。Google Cloud Print の代替として一般的。
 - [web-print-pdf (Web Print Expert)](https://webprintpdf.com/) — オプションのリモートジョブ取得付きローカルエージェント。
 - [node-hiprint-transit](https://github.com/Xavier9896/node-hiprint-transit) — ネットワーク越しの hiprint クライアント向けリレー。
+- [Labelixa DirectPrint](https://labelixa.com/download) — クラウド印刷 API → 小型ローカルエージェント（Windows、macOS、Linux）→ ネットワーク／USB ラベルプリンター。受信用のファイアウォールポートは不要。商用。無料プランは 25 枚の一回限りの試用付き。
 - Google Cloud Print — **サービス終了**。歴史的な文脈としてのみ記載。
 
 ---

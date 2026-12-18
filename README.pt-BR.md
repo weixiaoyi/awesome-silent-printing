@@ -168,6 +168,7 @@ Melhor quando sua frota é majoritariamente de uma marca de hardware.
 - [PrintNode](https://www.printnode.com/en) — API na nuvem → cliente local → impressora; substituto comum do Google Cloud Print.
 - [web-print-pdf (Web Print Expert)](https://webprintpdf.com/) — Agente local com pull opcional de jobs remotos.
 - [node-hiprint-transit](https://github.com/Xavier9896/node-hiprint-transit) — Relay para clientes hiprint entre redes.
+- [Labelixa DirectPrint](https://labelixa.com/download) — API de impressão na nuvem → pequeno agente local (Windows, macOS, Linux) → impressoras de etiquetas em rede ou USB; sem porta de entrada no firewall. Comercial; o plano gratuito inclui um teste único de 25 etiquetas.
 - Google Cloud Print — **Descontinuado**; listado apenas como contexto histórico.
 
 ---

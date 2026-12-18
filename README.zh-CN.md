@@ -168,6 +168,7 @@ LNA 影响的是**所有**走本机回环的打印桥接（QZ、web-print-pdf、
 - [PrintNode](https://www.printnode.com/en) — 云 API → 本机 Client → 打印机；常见 GCP 替代。
 - [web-print-pdf（Web Print Expert）](https://webprintpdf.com/) — 本地客户端，可选远程拉任务。
 - [node-hiprint-transit](https://github.com/Xavier9896/node-hiprint-transit) — hiprint 跨网段中继。
+- [Labelixa DirectPrint](https://labelixa.com/download) — 云打印 API → 本地小型代理（Windows、macOS、Linux）→ 网络或 USB 标签打印机；无需开放入站防火墙端口。商业产品；免费版含一次性 25 张标签试用。
 - Google Cloud Print — **已关停**；仅作历史备注。
 
 ---

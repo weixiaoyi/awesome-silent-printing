@@ -168,6 +168,7 @@ Am besten, wenn Ihre Flotte überwiegend eine Hardwaremarke nutzt.
 - [PrintNode](https://www.printnode.com/en) — Cloud-API → lokaler Client → Drucker; gängiger Google Cloud Print-Ersatz.
 - [web-print-pdf (Web Print Expert)](https://webprintpdf.com/) — Lokaler Agent mit optionalem Remote-Job-Pull.
 - [node-hiprint-transit](https://github.com/Xavier9896/node-hiprint-transit) — Relay für hiprint-Clients über Netzwerke.
+- [Labelixa DirectPrint](https://labelixa.com/download) — Cloud-Druck-API → kleiner lokaler Agent (Windows, macOS, Linux) → Netzwerk- oder USB-Etikettendrucker; kein eingehender Firewall-Port nötig. Kommerziell; der Free-Plan enthält einen einmaligen Test mit 25 Etiketten.
 - Google Cloud Print — **Eingestellt**; nur als historischer Kontext aufgeführt.
 
 ---

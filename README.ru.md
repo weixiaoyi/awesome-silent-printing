@@ -170,6 +170,7 @@
 - [PrintNode](https://www.printnode.com/en) — Cloud API → локальный клиент → принтер; распространённая замена Google Cloud Print.
 - [web-print-pdf (Web Print Expert)](https://webprintpdf.com/) — Локальный агент с опциональной выборкой удалённых заданий.
 - [node-hiprint-transit](https://github.com/Xavier9896/node-hiprint-transit) — Ретранслятор для hiprint-клиентов через сети.
+- [Labelixa DirectPrint](https://labelixa.com/download) — облачный API печати → небольшой локальный агент (Windows, macOS, Linux) → сетевые или USB-принтеры этикеток; входящий порт в файрволе не нужен. Коммерческий; бесплатный план включает разовый тест на 25 этикеток.
 - Google Cloud Print — **Закрыт**; указан только как исторический контекст.
 
 ---
